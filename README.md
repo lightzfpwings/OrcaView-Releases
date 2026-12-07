@@ -10,7 +10,7 @@ OrcaView prepares molecular calculations and reads results from ORCA. This repos
 | Windows x64 | [OrcaView portable ZIP](https://github.com/lightzfpwings/OrcaView-Releases/releases/download/v0.1.0b6/OrcaView-0.1.0b6-Windows-x64-portable.zip) |
 | Linux x86-64 | [OrcaView portable tar.gz](https://github.com/lightzfpwings/OrcaView-Releases/releases/download/v0.1.0b6/OrcaView-0.1.0b6-Linux-x86_64.tar.gz) |
 
-To install Beta 6, download the package for your platform from this page. The release includes a SHA-256 manifest and optional language and color packs. Running calculations requires a separate ORCA installation. If you have Beta 5 or an earlier version, use this page for a one-time manual upgrade. From Beta 6 onward, `Help → Check for Updates…` and `orcaview update check` read the public release feed. [Release notes and checksums](https://github.com/lightzfpwings/OrcaView-Releases/releases/tag/v0.1.0b6)
+To install Beta 6, download the package for your platform from this page. The release includes a SHA-256 manifest and optional language and color packs. Running calculations requires a separate ORCA installation. Earlier versions can find Beta 6 through the original OrcaView update feed. The distributed Beta 6 builds use this compatibility feed for update checks. [Primary OrcaView releases](https://github.com/lightzfpwings/OrcaView/releases) [Release notes and checksums](https://github.com/lightzfpwings/OrcaView-Releases/releases/tag/v0.1.0b6)
 
 ## Bundled dependencies
 
